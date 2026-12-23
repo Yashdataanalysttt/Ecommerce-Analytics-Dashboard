@@ -66,3 +66,8 @@ This analysis helps businesses:
 The project demonstrates how Power BI can be used to analyse business data, monitor key performance indicators, identify performance gaps and communicate actionable insights through interactive dashboards.
 
 It provides practical experience in business intelligence, data visualization and analytical problem-solving.
+
+## 8. Project Dashboards
+
+<img width="1257" height="699" alt="E4" src="https://github.com/user-attachments/assets/6c747314-2c43-4243-9880-20a51b73aecf" />
+
