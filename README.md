@@ -69,5 +69,11 @@ It provides practical experience in business intelligence, data visualization an
 
 ## 8. Project Dashboards
 
-<img width="1257" height="699" alt="E4" src="https://github.com/user-attachments/assets/6c747314-2c43-4243-9880-20a51b73aecf" />
+<img width="1266" height="708" alt="E1" src="https://github.com/user-attachments/assets/909746cb-c3ce-4bc3-9440-023e6274e5b3" />
+<img width="1257" height="695" alt="E2" src="https://github.com/user-attachments/assets/3b7c9df7-2587-4a84-8bc9-6273c6293b87" />
+<img width="1239" height="708" alt="E3" src="https://github.com/user-attachments/assets/1c3e58fb-5adb-4592-aebc-62e33e9b36ea" />
+<img width="1257" height="699" alt="E4" src="https://github.com/user-attachments/assets/9301b473-7987-4535-a6aa-e064f9428be0" />
+
+
+
 
